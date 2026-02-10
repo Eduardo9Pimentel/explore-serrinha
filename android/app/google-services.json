@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "805646315269",
+    "project_id": "explore-serrinha",
+    "storage_bucket": "explore-serrinha.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:805646315269:android:802dbc7eb062f7bf31916c",
+        "android_client_info": {
+          "package_name": "com.example.explore_serrinha"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBLTqzb6gHbsfa0wn3JeNldqIp244F9LQw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
