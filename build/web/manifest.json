@@ -1,0 +1,35 @@
+{
+    "name": "Explore Serrinha do Alambari",
+    "short_name": "Explore Serrinha",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#F2F5F2",
+    "theme_color": "#2D5A27",
+    "description": "O guia oficial de turismo, eventos e serviços da Serrinha do Alambari.",
+    "orientation": "portrait-primary",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}
